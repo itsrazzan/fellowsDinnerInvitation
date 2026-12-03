@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Invitation from '@/components/Invitation';
-import { readGuestData } from '@/lib/data';
+import { readGuestData } from '@/lib/blob';
 import { findGuest } from '@/lib/guests';
 
 export const dynamic = 'force-dynamic';
@@ -11,7 +11,7 @@ type Props = {
 };
 
 async function getGuest(slug: string) {
-  const data = await readGuestData();
+  const { data } = await readGuestData();
   return findGuest(data.guests, slug);
 }
 
