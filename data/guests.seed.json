@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "guests": [
+    {
+      "id": "g-01-nurkhasa-siregar",
+      "no": 1,
+      "name": "Ibu Nurkhasa Siregar",
+      "slug": "01-nurkhasa-siregar",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-02-novita-yunus",
+      "no": 2,
+      "name": "Ibu Novita Yunus",
+      "slug": "02-novita-yunus",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-03-nia-mangkona",
+      "no": 3,
+      "name": "Ibu Nia Mangkona",
+      "slug": "03-nia-mangkona",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-04-ade-nurma",
+      "no": 4,
+      "name": "Ibu Ade Nurma",
+      "slug": "04-ade-nurma",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-05-rini-azwein-jenie",
+      "no": 5,
+      "name": "Ibu Rini Azwien Jenie",
+      "slug": "05-rini-azwein-jenie",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-06-hesty-rosmawaty",
+      "no": 6,
+      "name": "Ibu Hesty Rosmawaty",
+      "slug": "06-hesty-rosmawaty",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-07-prof-r-dr-ir-anita-firmanti-eko-susetyowati-m-t",
+      "no": 7,
+      "name": "Ibu Prof. (R). Dr. Ir. Anita Firmanti Eko Susetyowati, M.T., CPEC.",
+      "slug": "07-prof-r-dr-ir-anita-firmanti-eko-susetyowati-m-t",
+      "salutation": "Ibu",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-08-nurhayati-subakat",
+      "no": 8,
+      "name": "Ibu Nurhayati Subakat",
+      "slug": "08-nurhayati-subakat",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-09-ibu-manilla-ella",
+      "no": 9,
+      "name": "Ibu Manilla Ella",
+      "slug": "09-ibu-manilla-ella",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-10-kalimantan-diamond-coal-bapak-gusti-chaliq-ata-b",
+      "no": 10,
+      "name": "Bapak Gusti Chaliq Ata Buana & Bapak Rahimi (Kalimantan Diamond Coal)",
+      "slug": "10-kalimantan-diamond-coal-bapak-gusti-chaliq-ata-b",
+      "salutation": "Bapak",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-11-pt-kalimantan-prima-persada",
+      "no": 11,
+      "name": "PT Kalimantan Prima Persada",
+      "slug": "11-pt-kalimantan-prima-persada",
+      "salutation": "Bapak/Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-12-ahmad-rivai-tauhid-siti-indiyah",
+      "no": 12,
+      "name": "Bapak Ahmad Rivai Tauhid & Ibu Siti Indiyah Maskuroh",
+      "slug": "12-ahmad-rivai-tauhid-siti-indiyah",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-13-renny-astuti",
+      "no": 13,
+      "name": "Ibu Renny Astuti",
+      "slug": "13-renny-astuti",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-14-aditya-dena-kurniawan",
+      "no": 14,
+      "name": "Bapak Aditya Dena Kurniawan",
+      "slug": "14-aditya-dena-kurniawan",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-15-i-made-dana-tangkas",
+      "no": 15,
+      "name": "Bapak Prof. I Made Dana Tangkas",
+      "slug": "15-i-made-dana-tangkas",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-16-wahyu-hidayah-sudirman",
+      "no": 16,
+      "name": "Ibu Wahyu Hidayah & Bapak Sudirman",
+      "slug": "16-wahyu-hidayah-sudirman",
+      "salutation": "Bapak dan Ibu"
+    },
+    {
+      "id": "g-17-andintya-maris",
+      "no": 17,
+      "name": "Ibu Andintya Maris",
+      "slug": "17-andintya-maris",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-18-cut-hafitatul-aini",
+      "no": 18,
+      "name": "Ibu Cut Hafitatul Aini",
+      "slug": "18-cut-hafitatul-aini",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-19-dina-evangelista-d",
+      "no": 19,
+      "name": "Ibu Dina Evangelista D",
+      "slug": "19-dina-evangelista-d",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-20-rahayu-sutapi-wiradati",
+      "no": 20,
+      "name": "Ibu Rahayu Sutapi Wiradati",
+      "slug": "20-rahayu-sutapi-wiradati",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-21-endang-soesilowati",
+      "no": 21,
+      "name": "Ibu Hj. Endang Soesilowati & Bapak dr. Sadi Hariono, M.MRS",
+      "slug": "21-endang-soesilowati",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-22-uli-agustina-abbas-reza-permana-topobroto",
+      "no": 22,
+      "name": "Ibu Uli Agustina Abbas & Bapak Reza Permana Topobroto",
+      "slug": "22-uli-agustina-abbas-reza-permana-topobroto",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-23-coach-winan-prasiwi-westiningdyah-ibrahim",
+      "no": 23,
+      "name": "Coach Winan / Prasiwi Westiningdyah Ibrahim",
+      "slug": "23-coach-winan-prasiwi-westiningdyah-ibrahim",
+      "salutation": "Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-24-bunda-yulie",
+      "no": 24,
+      "name": "Bunda Yulie",
+      "slug": "24-bunda-yulie",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-25-coach-ani-noor-isfiani",
+      "no": 25,
+      "name": "Coach Ani Noor",
+      "slug": "25-coach-ani-noor-isfiani",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-26-bunda-lina-haryani",
+      "no": 26,
+      "name": "Bunda Lina Haryani",
+      "slug": "26-bunda-lina-haryani",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-27-djulaeti-unu-suwarno",
+      "no": 27,
+      "name": "Ibu Djulaeti Unu Suwarno & Bapak Abdul Wahid Ismail",
+      "slug": "27-djulaeti-unu-suwarno",
+      "salutation": "Bapak dan Ibu"
+    },
+    {
+      "id": "g-28-ari-sumarto-taslim",
+      "no": 28,
+      "name": "Bapak Ari Sumarto Taslim",
+      "slug": "28-ari-sumarto-taslim",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-29-anna-rosita-subagdja",
+      "no": 29,
+      "name": "Ibu Anna Rosita Subagdja",
+      "slug": "29-anna-rosita-subagdja",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-30-rozainbahri-noor",
+      "no": 30,
+      "name": "Bapak Rozainbahri Noor",
+      "slug": "30-rozainbahri-noor",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-31-ika-kartika-johan",
+      "no": 31,
+      "name": "Ibu Ika Kartika Johan & Bapak Reza Bagus Ghozali",
+      "slug": "31-ika-kartika-johan",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-32-hilman-risan-dan-rafitya-rahisa",
+      "no": 32,
+      "name": "Bapak Hilman Risan & Rafitya Risa",
+      "slug": "32-hilman-risan-dan-rafitya-rahisa",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-33-reza-bagus-ghozali",
+      "no": 33,
+      "name": "Reza Bagus Ghozali",
+      "slug": "33-reza-bagus-ghozali",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-34-bki",
+      "no": 34,
+      "name": "BKI",
+      "slug": "34-bki",
+      "salutation": "Bapak/Ibu"
+    },
+    {
+      "id": "g-35-zarhan-fajriyanto-rita-novita",
+      "no": 35,
+      "name": "Bapak Zarhan Fajriyanto & Ibu Rita Novita",
+      "slug": "35-zarhan-fajriyanto-rita-novita",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-36-aria-ranaldo",
+      "no": 36,
+      "name": "Aria Ranaldo",
+      "slug": "36-aria-ranaldo",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-37-linda-damayanti",
+      "no": 37,
+      "name": "Umi Linda Damayanti",
+      "slug": "37-linda-damayanti",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-38-coach-triyanto",
+      "no": 38,
+      "name": "Bapak Triyanto",
+      "slug": "38-coach-triyanto",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-39-syahrani-budi",
+      "no": 39,
+      "name": "Bapak Syahrani Budi",
+      "slug": "39-syahrani-budi",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-40-ismail-fahmi",
+      "no": 40,
+      "name": "Bapak Ismail Fahmi & Agnes Tri Harjanigrum",
+      "slug": "40-ismail-fahmi",
+      "salutation": "Bapak dan Ibu"
+    },
+    {
+      "id": "g-41-suwignyo-budiman",
+      "no": 41,
+      "name": "Bapak Suwignyo Budiman",
+      "slug": "41-suwignyo-budiman",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-42-bapak-hairuzzaman",
+      "no": 42,
+      "name": "Bapak Hairuzzaman",
+      "slug": "42-bapak-hairuzzaman",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-43-budi-harto",
+      "no": 43,
+      "name": "Bapak Budi Harto",
+      "slug": "43-budi-harto",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-44-musa-rajekshah",
+      "no": 44,
+      "name": "Bapak Musa Rajekshah",
+      "slug": "44-musa-rajekshah",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-45-coach-linda-rheins",
+      "no": 45,
+      "name": "Coach Linda Rheins",
+      "slug": "45-coach-linda-rheins",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-46-rita-nurmala-mahendra",
+      "no": 46,
+      "name": "Ibu Rita Nurmala & Bapak Putut Mahendra",
+      "slug": "46-rita-nurmala-mahendra",
+      "salutation": "Bapak dan Ibu"
+    },
+    {
+      "id": "g-47-edi-eko-prasetyo",
+      "no": 47,
+      "name": "Bapak Edi Eko Prasetyo",
+      "slug": "47-edi-eko-prasetyo",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-48-suhailey-binti-badderul",
+      "no": 48,
+      "name": "Ibu Suhailey Binti Badderul",
+      "slug": "48-suhailey-binti-badderul",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-49-dr-ir-indra-iskandar-m-si-m-i-kom",
+      "no": 49,
+      "name": "Bapak Dr. Ir. Indra Iskandar, M.Si., M.I.Kom",
+      "slug": "49-dr-ir-indra-iskandar-m-si-m-i-kom",
+      "salutation": "Bapak",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-50-yoke-susatyo-sudjono",
+      "no": 50,
+      "name": "Bapak Yoke Susatyo Sudjono",
+      "slug": "50-yoke-susatyo-sudjono",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-51-augi-w-haryadi",
+      "no": 51,
+      "name": "Bapak Augi W. Haryadi",
+      "slug": "51-augi-w-haryadi",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-52-widhi-bhaskara",
+      "no": 52,
+      "name": "Bapak Widhi Bhaskara & Ibu Naning",
+      "slug": "52-widhi-bhaskara",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-53-ibu-debong-ramji-made-mailinda",
+      "no": 53,
+      "name": "Ibu Made Mailinda Krisyanti & Bapak Muhammad Ramzi",
+      "slug": "53-ibu-debong-ramji-made-mailinda",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-54-yundriati",
+      "no": 54,
+      "name": "Ibu Yundriati",
+      "slug": "54-yundriati",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-55-vestita-merianti-wawan-sopian-juliana",
+      "no": 55,
+      "name": "Ibu Vestita Merianti & Wawan Sopian Juliana",
+      "slug": "55-vestita-merianti-wawan-sopian-juliana",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-56-laksdya-tni-edwin",
+      "no": 56,
+      "name": "Bapak Laksdya TNI Edwin & Ibu Wenny Susetyo Yanuati",
+      "slug": "56-laksdya-tni-edwin",
+      "salutation": "Bapak dan Ibu"
+    },
+    {
+      "id": "g-57-komunitas-wanita-ajaib-ibu-diah",
+      "no": 57,
+      "name": "Ibu PL. RCSD Diah Puspitawati, SE., CTMR (Komunitas Wanita Ajaib)",
+      "slug": "57-komunitas-wanita-ajaib-ibu-diah",
+      "salutation": "Ibu",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-58-pemkot-banjarmasin",
+      "no": 58,
+      "name": "Pemerintahan Kota Banjarmasin",
+      "slug": "58-pemkot-banjarmasin",
+      "salutation": "Bapak/Ibu"
+    },
+    {
+      "id": "g-59-kabupaten-bone-bolango",
+      "no": 59,
+      "name": "Kabupaten Bone Bolango",
+      "slug": "59-kabupaten-bone-bolango",
+      "salutation": "Bapak/Ibu"
+    },
+    {
+      "id": "g-60-kabupaten-gowa",
+      "no": 60,
+      "name": "Kabupaten Gowa",
+      "slug": "60-kabupaten-gowa",
+      "salutation": "Bapak/Ibu"
+    },
+    {
+      "id": "g-61-komjen-pol-nanan-s",
+      "no": 61,
+      "name": "Bapak Komjen Pol Nanan Soekarna",
+      "slug": "61-komjen-pol-nanan-s",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-62-pt-rejeki-berkah-berlimpah-ruah-fdc-dental-clini",
+      "no": 62,
+      "name": "Ibu Drg. Ita Lestari, MARS (FDC Dental Clinic) & Darmadi K., SH, MH",
+      "slug": "62-pt-rejeki-berkah-berlimpah-ruah-fdc-dental-clini",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-63-arsynergy-company",
+      "no": 63,
+      "name": "Bapak Azhar Risyad (ARSynergy)",
+      "slug": "63-arsynergy-company",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-64-illmilda-johan",
+      "no": 64,
+      "name": "Ibu Drg. Illmilda Johan & Bapak Letkol Inf Zierda Aulia Salam, S.Hub.Int., M.H.I.",
+      "slug": "64-illmilda-johan",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-65-ira-sutiara-ahmad-taufik-ismail",
+      "no": 65,
+      "name": "Ibu Ira Sutiara & Bapak Ahmad Taufik Ismail",
+      "slug": "65-ira-sutiara-ahmad-taufik-ismail",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-66-sumardjono-hardjowisastro",
+      "no": 66,
+      "name": "Bapak Purn. Sumardjono Hardjowisastro",
+      "slug": "66-sumardjono-hardjowisastro",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-67-nursia-daeng-pasolong",
+      "no": 67,
+      "name": "Ibu Nursia Daeng Pasolong",
+      "slug": "67-nursia-daeng-pasolong",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-68-suwignyo-budiman",
+      "no": 68,
+      "name": "Bapak Suwignyo Budiman",
+      "slug": "68-suwignyo-budiman",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-69-coach-ani",
+      "no": 69,
+      "name": "Coach Ani",
+      "slug": "69-coach-ani",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-70-coach-dewi-odjar-mayang",
+      "no": 70,
+      "name": "Coach Dewi Odjar (mayang)",
+      "slug": "70-coach-dewi-odjar-mayang",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-71-coach-nurbaeti",
+      "no": 71,
+      "name": "Coach Nurbaeti",
+      "slug": "71-coach-nurbaeti",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-72-bunda-lesje-s-latief",
+      "no": 72,
+      "name": "Bunda Lesje S. Latief",
+      "slug": "72-bunda-lesje-s-latief",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-73-lea-irawan",
+      "no": 73,
+      "name": "Bunda Lea Irawan",
+      "slug": "73-lea-irawan",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-74-yulie-zm",
+      "no": 74,
+      "name": "Coach Yulie ZM",
+      "slug": "74-yulie-zm",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-75-coach-winan",
+      "no": 75,
+      "name": "Coach Winanuntungtyas",
+      "slug": "75-coach-winan",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-76-coach-linda-rheins",
+      "no": 76,
+      "name": "Coach Linda Rheins",
+      "slug": "76-coach-linda-rheins",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-77-ibu-diana-dewi",
+      "no": 77,
+      "name": "Ibu Diana Dewi (PT Suri Nusantara Jaya)",
+      "slug": "77-ibu-diana-dewi",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-78-ibu-hijrah-masud",
+      "no": 78,
+      "name": "Ibu Hijrah Mas'ud (Barokah Perkasa Group)",
+      "slug": "78-ibu-hijrah-masud",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-79-ibu-syamsiah",
+      "no": 79,
+      "name": "Ibu Syamsiah",
+      "slug": "79-ibu-syamsiah",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-80-bapak-ade-supandi",
+      "no": 80,
+      "name": "Bapak Purn. Ade Supandi",
+      "slug": "80-bapak-ade-supandi",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-81-bapak-indrajaya-s-e-dpr-ri",
+      "no": 81,
+      "name": "Bapak Indrajaya S.E. (DPR RI)",
+      "slug": "81-bapak-indrajaya-s-e-dpr-ri",
+      "salutation": "Bapak"
+    },
+    {
+      "id": "g-82-ibu-marina-afah-marvin-t-wattimena",
+      "no": 82,
+      "name": "Ibu Marina Afah (Presiden Herbalife) & Marvin T. Wattimena",
+      "slug": "82-ibu-marina-afah-marvin-t-wattimena",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-xlong"
+    },
+    {
+      "id": "g-83-ibu-riva-presiden-herbalife-suami",
+      "no": 83,
+      "name": "Ibu Riva (Presiden Herbalife) & Suami",
+      "slug": "83-ibu-riva-presiden-herbalife-suami",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-84-bapak-teuku-rinaldi-hadiprana-istri",
+      "no": 84,
+      "name": "Bapak Teuku Rinaldi (Hadiprana) & Istri",
+      "slug": "84-bapak-teuku-rinaldi-hadiprana-istri",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-85-bapak-twiridjo-pramono-yeni-pramono",
+      "no": 85,
+      "name": "Bapak Twiridjo Pramono & Ibu Yeni Pramono",
+      "slug": "85-bapak-twiridjo-pramono-yeni-pramono",
+      "salutation": "Bapak dan Ibu",
+      "nameClass": "is-long"
+    },
+    {
+      "id": "g-86-surveyor-indonesia",
+      "no": 86,
+      "name": "Surveyor Indonesia",
+      "slug": "86-surveyor-indonesia",
+      "salutation": "Bapak/Ibu"
+    },
+    {
+      "id": "g-87-sucofindo",
+      "no": 87,
+      "name": "Sucofindo",
+      "slug": "87-sucofindo",
+      "salutation": "Bapak/Ibu"
+    },
+    {
+      "id": "g-88-oma-anna-rohim",
+      "no": 88,
+      "name": "Oma Anna Rohim",
+      "slug": "88-oma-anna-rohim",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-89-mama-etty-sofiaty",
+      "no": 89,
+      "name": "Mama Etty Sofiaty",
+      "slug": "89-mama-etty-sofiaty",
+      "salutation": "Ibu"
+    },
+    {
+      "id": "g-100-ibu-rieka-reskantika",
+      "no": 100,
+      "name": "Ibu Rieka Reskantika",
+      "slug": "100-ibu-rieka-reskantika",
+      "salutation": "Ibu"
+    }
+  ]
+}
