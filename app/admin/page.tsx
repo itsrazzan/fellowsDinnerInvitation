@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { logoutAction } from '@/app/admin/actions';
+import CopyLinkButton from '@/components/CopyLinkButton';
 import DeleteGuestButton from '@/components/DeleteGuestButton';
 import GuestForm from '@/components/GuestForm';
 import { getSession } from '@/lib/auth';
@@ -103,6 +104,7 @@ export default async function AdminPage({ searchParams }: Props) {
                         >
                           Edit
                         </Link>
+                        <CopyLinkButton slug={guest.slug} />
                         <DeleteGuestButton id={guest.id} name={guest.name} />
                       </div>
                     </td>

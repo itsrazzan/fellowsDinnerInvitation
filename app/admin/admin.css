@@ -268,3 +268,51 @@
     display: none;
   }
 }
+
+/* === Revisi kontras & utility === */
+.admin-shell { font-weight: 400; color: #e8eef8; }
+.admin-card { background: rgba(6, 14, 32, 0.92); }
+.admin-eyebrow { color: #f0d48e; }
+.admin-label { color: #cfdae9; font-weight: 600; }
+.admin-hint { color: #c3cfe2; font-size: 0.85rem; }
+.admin-input,
+.admin-select {
+  border-color: rgba(184, 198, 220, 0.45);
+  background: rgba(3, 8, 19, 0.85);
+}
+.admin-input::placeholder { color: rgba(203, 214, 232, 0.75); }
+.admin-table th,
+.admin-slug,
+.admin-count,
+.admin-empty { color: #c3cfe2; }
+
+.admin-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Link teks di dalam hint (mis. "Kembali ke undangan") */
+.admin-hint a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.admin-hint a:hover {
+  color: #ffffff;
+  text-decoration-thickness: 2px;
+}
+
+.admin-hint a:focus-visible {
+  outline: 2px solid var(--gold-300);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
