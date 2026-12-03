@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "extract": "node scripts/extract-legacy.mjs"
+    "extract": "node scripts/extract-legacy.mjs",
+    "seed": "node scripts/seed.mjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   },
   "dependencies": {
     "@vercel/blob": "^2.9.0",

@@ -63,6 +63,12 @@ export async function writeGuestData(data: GuestData, etag?: string): Promise<Gu
     return payload;
   }
 
+  if (process.env.VERCEL) {
+    throw new Error(
+      'Vercel Blob belum terhubung ke project ini. Hubungkan Blob store lalu redeploy.',
+    );
+  }
+
   await fs.mkdir(path.dirname(LOCAL_PATH), { recursive: true });
   await fs.writeFile(LOCAL_PATH, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
   return payload;
