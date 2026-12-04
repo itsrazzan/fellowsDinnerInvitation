@@ -1,4 +1,5 @@
 import MusicToggle from '@/components/MusicToggle';
+import OpeningGate from '@/components/OpeningGate';
 import RevealInit from '@/components/RevealInit';
 import { getNameClass, type Guest } from '@/lib/guests';
 
@@ -35,8 +36,9 @@ export default function Invitation({ guest, variant = 'personal' }: InvitationPr
       <div className="grain" aria-hidden="true" />
 
       <MusicToggle />
+      <OpeningGate guest={guest} />
 
-      <main>
+      <main id="invitation-content" tabIndex={-1}>
         <div className="rays" aria-hidden="true">
           <div className="rays__layer rays__layer--a" />
           <div className="rays__layer rays__layer--b" />

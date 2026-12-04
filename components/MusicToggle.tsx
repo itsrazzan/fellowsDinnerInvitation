@@ -37,6 +37,7 @@ export default function MusicToggle() {
     }
 
     function play() {
+      if (!audio!.paused) return;
       audio!.volume = 0;
       const promise = audio!.play();
       const onPlay = () => {
@@ -65,6 +66,10 @@ export default function MusicToggle() {
       }
     }
 
+    function onInvitationOpen() {
+      if (!userOff) play();
+    }
+
     const gestures = ['pointerdown', 'keydown', 'touchend'] as const;
 
     function onFirstGesture(event: Event) {
@@ -87,23 +92,14 @@ export default function MusicToggle() {
     }
 
     button.addEventListener('click', onClick);
+    window.addEventListener('invitation:open', onInvitationOpen);
     gestures.forEach((type) => document.addEventListener(type, onFirstGesture, true));
     document.addEventListener('visibilitychange', onVisibilityChange);
-
-    audio.volume = 0;
-    const autoplay = audio.play();
-    if (autoplay && autoplay.then) {
-      autoplay
-        .then(() => {
-          updateUi(true);
-          fade(TARGET, 2500);
-        })
-        .catch(() => {});
-    }
 
     return () => {
       window.clearInterval(fadeTimer);
       button.removeEventListener('click', onClick);
+      window.removeEventListener('invitation:open', onInvitationOpen);
       gestures.forEach((type) => document.removeEventListener(type, onFirstGesture, true));
       document.removeEventListener('visibilitychange', onVisibilityChange);
       audio.pause();
