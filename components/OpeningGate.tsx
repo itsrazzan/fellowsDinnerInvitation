@@ -71,7 +71,6 @@ export default function OpeningGate({ guest }: OpeningGateProps) {
         <button ref={buttonRef} type="button" className="gate__button" onClick={openInvitation}>
           Buka Undangan
         </button>
-        <p className="gate__hint">Musik akan diputar setelah undangan dibuka</p>
       </div>
     </div>
   );

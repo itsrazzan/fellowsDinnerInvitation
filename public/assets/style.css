@@ -772,13 +772,6 @@ html.js:has(.gate) .fade-in { animation-play-state: paused; }
   outline-offset: 3px;
 }
 
-.gate__hint {
-  margin: 16px 0 0;
-  font-size: 11px;
-  letter-spacing: .04em;
-  color: var(--mist);
-}
-
 #invitation-content:focus { outline: none; }
 
 @keyframes gateRise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
