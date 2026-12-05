@@ -15,6 +15,34 @@ export default function MusicToggle() {
     let userOff = false;
     let resume = false;
     let fadeTimer: number | undefined;
+    let cancelPreload = false;
+
+    // preload="none" menjaga file 1,8 MB tidak berebut bandwidth dengan aset
+    // yang menentukan LCP. Setelah halaman selesai dimuat, musik dibuffer di
+    // belakang layar supaya siap saat tamu menekan "Buka Undangan".
+    function preloadMusic() {
+      if (cancelPreload || audio!.preload === 'auto') return;
+      audio!.preload = 'auto';
+      audio!.load();
+    }
+
+    function schedulePreload() {
+      if (cancelPreload) return;
+      const idleWindow = window as Window & {
+        requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number;
+      };
+      if (idleWindow.requestIdleCallback) {
+        idleWindow.requestIdleCallback(preloadMusic, { timeout: 3000 });
+      } else {
+        window.setTimeout(preloadMusic, 1200);
+      }
+    }
+
+    if (document.readyState === 'complete') {
+      schedulePreload();
+    } else {
+      window.addEventListener('load', schedulePreload, { once: true });
+    }
 
     function fade(to: number, ms: number, done?: () => void) {
       window.clearInterval(fadeTimer);
@@ -38,6 +66,7 @@ export default function MusicToggle() {
 
     function play() {
       if (!audio!.paused) return;
+      preloadMusic();
       audio!.volume = 0;
       const promise = audio!.play();
       const onPlay = () => {
@@ -97,6 +126,8 @@ export default function MusicToggle() {
     document.addEventListener('visibilitychange', onVisibilityChange);
 
     return () => {
+      cancelPreload = true;
+      window.removeEventListener('load', schedulePreload);
       window.clearInterval(fadeTimer);
       button.removeEventListener('click', onClick);
       window.removeEventListener('invitation:open', onInvitationOpen);
@@ -108,7 +139,7 @@ export default function MusicToggle() {
 
   return (
     <>
-      <audio ref={audioRef} id="bgm" src="/assets/bgm.mp3" loop preload="auto" />
+      <audio ref={audioRef} id="bgm" src="/assets/bgm.mp3" loop preload="none" />
       <button
         ref={buttonRef}
         className="music"

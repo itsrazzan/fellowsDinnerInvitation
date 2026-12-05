@@ -692,7 +692,12 @@ html.js:has(.gate) { overflow: hidden; }
 
 /* Tahan koreografi konten sampai undangan dibuka. */
 html.js:has(.gate) .card,
-html.js:has(.gate) .fade-in { animation-play-state: paused; }
+html.js:has(.gate) .fade-in,
+html.js:has(.gate) .rays__layer,
+html.js:has(.gate) .bokeh,
+html.js:has(.gate) .shard,
+html.js:has(.gate) .grain,
+html.js:has(.gate) .title__main { animation-play-state: paused; }
 
 .gate__inner {
   width: min(560px, 100%);
